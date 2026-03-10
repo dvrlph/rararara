@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Asian College of Technology – North Campus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ═══════════ NAV ═══════════ -->
+<nav id="navbar">
+  <a class="nav-logo" href="#">
+    <div class="emblem">ACT</div>
+    <div class="name">Asian College of Technology<span>North Campus</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#programs">Programs</a></li>
+    <li><a href="#news">Announcements</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-cta" data-modal="apply">Apply Now</button>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-drawer" id="mobile-drawer">
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#programs">Programs</a></li>
+    <li><a href="#news">Announcements</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="drawer-cta" data-modal="apply">Apply Now</button>
+</div>
+
+
+<!-- ═══════════ HERO ═══════════ -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Asian College of Technology — North Campus</p>
+    <h1>Where <span class="gold">Innovation</span><br>Meets Excellence</h1>
+    <p class="hero-sub">Empowering the next generation of technology leaders with world-class education, cutting-edge facilities, and a culture of discovery.</p>
+    <div class="hero-actions">
+      <button class="btn-red" data-modal="apply">Apply for Admission</button>
+      <a href="#programs" class="btn-ghost">Explore Programs</a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat"><span class="stat-num" data-count="12000" data-suffix="+">0</span><span class="stat-label">Students Enrolled</span></div>
+    <div class="stat"><span class="stat-num" data-count="85" data-suffix="+">0</span><span class="stat-label">Academic Programs</span></div>
+    <div class="stat"><span class="stat-num" data-count="98" data-suffix="%">0</span><span class="stat-label">Graduate Employment</span></div>
+    <div class="stat"><span class="stat-num" data-count="40" data-suffix="+">0</span><span class="stat-label">Years of Excellence</span></div>
+  </div>
+</section>
+
+
+<!-- ═══════════ ABOUT ═══════════ -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">About ACT North Campus</span>
+      <h2>Shaping Tomorrow's Technology Leaders</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>Asian College of Technology – North Campus is a premier institution dedicated to providing high-quality, industry-aligned education in technology, engineering, business, and the sciences. Since our founding in 1984, we have stood at the forefront of academic innovation in Asia.</p>
+        <blockquote>"Our mission is to cultivate competent, ethical, and globally competitive graduates who contribute meaningfully to society and the advancement of technology."</blockquote>
+        <p>Located in Mandaue City, Cebu, our campus features state-of-the-art laboratories, collaborative study spaces, and direct industry partnerships that bridge the gap between academia and the professional world.</p>
+      </div>
+      <div class="about-cards">
+        <div class="about-card accent-red">
+          <span class="card-icon">🎓</span>
+          <h4>CHED Accredited</h4>
+          <p>All programs meet the highest standards set by the Commission on Higher Education.</p>
+        </div>
+        <div class="about-card accent-navy">
+          <span class="card-icon">🔬</span>
+          <h4>Research-Driven</h4>
+          <p>Active research centers producing groundbreaking work in applied technology and AI.</p>
+        </div>
+        <div class="about-card accent-navy">
+          <span class="card-icon">🌏</span>
+          <h4>Global Network</h4>
+          <p>Partner universities across Asia, Europe, and the Americas for exchange programs.</p>
+        </div>
+        <div class="about-card accent-navy">
+          <span class="card-icon">💼</span>
+          <h4>Industry Partnerships</h4>
+          <p>MOUs with 200+ companies for internships and fast-track employment of graduates.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════ PROGRAMS ═══════════ -->
+<section class="programs" id="programs">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Academic Programs</span>
+      <h2>Degrees Built for the Digital Economy</h2>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All Programs</button>
+      <button class="filter-btn" data-filter="computing">Computing</button>
+      <button class="filter-btn" data-filter="engineering">Engineering</button>
+      <button class="filter-btn" data-filter="business">Business</button>
+      <button class="filter-btn" data-filter="graduate">Graduate</button>
+    </div>
+
+    <div class="programs-grid">
+
+      <div class="prog-card gold-top" data-dept="computing">
+        <div class="prog-body">
+          <span class="prog-college">College of Computing</span>
+          <h3>BS Computer Science</h3>
+          <p>Algorithms, software engineering, AI, and systems — preparing graduates for leading tech roles globally.</p>
+        </div>
+        <div class="prog-foot">
+          <span class="prog-dur">4 Years · Full-time</span>
+          <button class="prog-link" data-modal="apply">Learn More →</button>
+        </div>
+      </div>
+
+      <div class="prog-card red-top" data-dept="computing">
+        <div class="prog-body">
+          <span class="prog-college">College of Computing</span>
+          <h3>BS Information Technology</h3>
+          <p>Networks, cybersecurity, database management, and IT infrastructure for enterprise environments.</p>
+        </div>
+        <div class="prog-foot">
+          <span class="prog-dur">4 Years · Full-time</span>
+          <button class="prog-link" data-modal="apply">Learn More →</button>
+        </div>
+      </div>
+
+      <div class="prog-card navy-top" data-dept="computing">
+        <div class="prog-body">
+          <span class="prog-college">College of Computing</span>
+          <h3>BS Data Science</h3>
+          <p>Statistics, machine learning, big data analytics, and data visualization for modern organizations.</p>
+        </div>
+        <div class="prog-foot">
+          <span class="prog-dur">4 Years · Full-time</span>
+          <button class="prog-link" data-modal="apply">Learn More →</button>
+        </div>
+      </div>
+
+      <div class="prog-card navy-top" data-dept="engineering">
+        <div class="prog-body">
+          <span class="prog-college">College of Engineering</span>
+          <h3>BS Electronics Engineering</h3>
+          <p>Circuits, embedded systems, communications, and IoT device engineering with hands-on training.</p>
+        </div>
+        <div class="prog-foot">
+          <span class="prog-dur">5 Years · Full-time</span>
+          <button class="prog-link" data-modal="apply">Learn More →</button>
+        </div>
+      </div>
+
+      <div class="prog-card navy-top" data-dept="engineering">
+        <div class="prog-body">
+          <span class="prog-college">College of Engineering</span>
+          <h3>BS Civil Engineering</h3>
+          <p>Structural design, construction management, and sustainable infrastructure development.</p>
+        </div>
+        <div class="prog-foot">
+          <span class="prog-dur">5 Years · Full-time</span>
+          <button class="prog-link" data-modal="apply">Learn More →</button>
+        </div>
+      </div>
+
+      <div class="prog-card navy-top" data-dept="business">
+        <div class="prog-body">
+          <span class="prog-college">College of Business</span>
+          <h3>BS Business Administration</h3>
+          <p>Marketing, Finance, and HRM specializations with a technology management lens.</p>
+        </div>
+        <div class="prog-foot">
+          <span class="prog-dur">4 Years · Full-time</span>
+          <button class="prog-link" data-modal="apply">Learn More →</button>
+        </div>
+      </div>
+
+      <div class="prog-card gold-top" data-dept="graduate">
+        <div class="prog-body">
+          <span class="prog-college">Graduate School</span>
+          <h3>MS Computer Science</h3>
+          <p>Advanced AI, computer vision, software architecture, and technology management research.</p>
+        </div>
+        <div class="prog-foot">
+          <span class="prog-dur">2 Years · Full/Part-time</span>
+          <button class="prog-link" data-modal="apply">Learn More →</button>
+        </div>
+      </div>
+
+      <div class="prog-card navy-top" data-dept="graduate">
+        <div class="prog-body">
+          <span class="prog-college">Graduate School</span>
+          <h3>Master of Business Administration</h3>
+          <p>Strategic leadership, innovation management, and entrepreneurship for working professionals.</p>
+        </div>
+        <div class="prog-foot">
+          <span class="prog-dur">2 Years · Part-time</span>
+          <button class="prog-link" data-modal="apply">Learn More →</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════ ANNOUNCEMENTS ═══════════ -->
+<section class="announcements" id="news">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">News &amp; Announcements</span>
+      <h2>Stay In the Loop</h2>
+    </div>
+    <div class="news-layout">
+
+      <div class="news-list">
+
+        <article class="news-item" data-tag="Admissions" data-tagclass="tag-red" data-day="15" data-mon="Mar"
+          data-title="Enrollment for S.Y. 2026–2027 Now Open"
+          data-body="Online application is now available for incoming freshmen, transferees, and graduate students. Secure your slot early — slots are limited per program. Visit the Admissions Office or apply through our online portal. Required documents include your high school credentials, birth certificate, and 2x2 photos.">
+          <div class="news-date"><div class="day">15</div><div class="mon">Mar</div></div>
+          <div class="news-body">
+            <span class="news-tag tag-red">Admissions</span>
+            <h4>Enrollment for S.Y. 2026–2027 Now Open</h4>
+            <p>Online application is now available for incoming freshmen, transferees, and graduate students. Secure your slot early — slots are limited.</p>
+          </div>
+        </article>
+
+        <article class="news-item" data-tag="Achievement" data-tagclass="tag-blue" data-day="10" data-mon="Mar"
+          data-title="ACT Students Win National Hackathon 2026"
+          data-body="Team ByteForge of BS Computer Science clinched 1st place at the National ICT Competition held in Manila, besting 300+ teams nationwide. The team developed an AI-powered disaster response system that impressed judges with its real-world applicability and technical execution. This marks ACT North Campus's third consecutive national win.">
+          <div class="news-date"><div class="day">10</div><div class="mon">Mar</div></div>
+          <div class="news-body">
+            <span class="news-tag tag-blue">Achievement</span>
+            <h4>ACT Students Win National Hackathon 2026</h4>
+            <p>Team ByteForge of BS Computer Science clinched 1st place at the National ICT Competition, besting 300+ teams nationwide.</p>
+          </div>
+        </article>
+
+        <article class="news-item" data-tag="Event" data-tagclass="tag-gold" data-day="28" data-mon="Feb"
+          data-title="Tech Summit 2026: Registration Now Open"
+          data-body="ACT North Campus hosts its annual technology summit featuring keynote speakers from Google, Microsoft, and leading Asian startups. This year's theme is 'AI for Social Good.' Registration is free for all enrolled ACT students. Seats are limited — register now through the Student Affairs office or the online portal.">
+          <div class="news-date"><div class="day">28</div><div class="mon">Feb</div></div>
+          <div class="news-body">
+            <span class="news-tag tag-gold">Event</span>
+            <h4>Tech Summit 2026: Registration Now Open</h4>
+            <p>ACT North Campus hosts its annual technology summit with keynote speakers from Google, Microsoft, and leading Asian startups.</p>
+          </div>
+        </article>
+
+        <article class="news-item" data-tag="Research" data-tagclass="tag-blue" data-day="20" data-mon="Feb"
+          data-title="New AI Research Center Inaugurated"
+          data-body="The ACT Artificial Intelligence and Machine Learning Research Center opens with state-of-the-art GPU computing resources and industry-funded research grants totaling ₱15 million. The center will focus on applied AI in healthcare, agriculture, and disaster response, and will be open for collaborative research with partner universities and industry.">
+          <div class="news-date"><div class="day">20</div><div class="mon">Feb</div></div>
+          <div class="news-body">
+            <span class="news-tag tag-blue">Research</span>
+            <h4>New AI Research Center Inaugurated</h4>
+            <p>The ACT AI and Machine Learning Research Center opens with GPU computing resources and ₱15M in industry-funded research grants.</p>
+          </div>
+        </article>
+
+        <article class="news-item" data-tag="Scholarships" data-tagclass="tag-red" data-day="05" data-mon="Feb"
+          data-title="Scholarship Applications for 2026–2027 Now Open"
+          data-body="Merit-based and need-based scholarship grants are now open for application. Qualified students may submit complete requirements at the Office of Student Affairs. The deadline for submission is March 30, 2026. Available scholarships include the Academic Excellence Grant, the Technology Innovation Scholarship, and the Financial Assistance Program for qualified applicants.">
+          <div class="news-date"><div class="day">05</div><div class="mon">Feb</div></div>
+          <div class="news-body">
+            <span class="news-tag tag-red">Scholarships</span>
+            <h4>Scholarship Applications for 2026–2027 Now Open</h4>
+            <p>Merit-based and need-based grants are now accepting applications. Deadline for submission is March 30, 2026.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <aside class="news-sidebar">
+        <div class="sidebar-box">
+          <h3>Quick Links</h3>
+          <button class="sidebar-link" data-modal="apply">→ Online Enrollment</button>
+          <a class="sidebar-link" href="#programs">→ View All Programs</a>
+          <a class="sidebar-link" href="#contact">→ Academic Calendar</a>
+          <a class="sidebar-link" href="#contact">→ Tuition &amp; Fees</a>
+          <button class="sidebar-link" data-modal="info">→ Scholarship Programs</button>
+          <a class="sidebar-link" href="#contact">→ Library Access</a>
+        </div>
+        <div class="sidebar-box hours-box">
+          <h3>Office Hours</h3>
+          <div class="hours-row">
+            <span class="hours-day">Mon – Fri</span>
+            <span class="hours-time">7:30 AM – 6:00 PM</span>
+          </div>
+          <div class="hours-row">
+            <span class="hours-day">Saturday</span>
+            <span class="hours-time">8:00 AM – 12:00 PM</span>
+          </div>
+          <div class="hours-row closed">
+            <span class="hours-day">Sun &amp; Holidays</span>
+            <span class="hours-time">Closed</span>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════ CONTACT ═══════════ -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Get In Touch</span>
+      <h2>We're Here to Help</h2>
+    </div>
+    <div class="contact-grid">
+
+      <div class="contact-cards">
+
+        <div class="contact-card">
+          <div class="contact-icon-wrap">📍</div>
+          <div class="contact-info">
+            <h4>Campus Address</h4>
+            <p>North Campus Drive, Tipolo<br>Mandaue City, Cebu 6014<br>Philippines</p>
+            <a href="https://maps.google.com" target="_blank" rel="noopener">View on Google Maps →</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon-wrap">📞</div>
+          <div class="contact-info">
+            <h4>Phone Numbers</h4>
+            <a href="tel:+6332-888-0000">Trunkline: (032) 888-0000</a>
+            <a href="tel:+6332-888-0001">Admissions: (032) 888-0001</a>
+            <a href="tel:+6332-888-0002">Registrar: (032) 888-0002</a>
+            <a href="tel:+6332-888-0099">Fax: (032) 888-0099</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon-wrap">✉️</div>
+          <div class="contact-info">
+            <h4>Email</h4>
+            <a href="mailto:northcampus@act.edu.ph">northcampus@act.edu.ph</a>
+            <a href="mailto:admissions.north@act.edu.ph">admissions.north@act.edu.ph</a>
+            <a href="mailto:registrar.north@act.edu.ph">registrar.north@act.edu.ph</a>
+            <a href="mailto:scholarships@act.edu.ph">scholarships@act.edu.ph</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon-wrap">🌐</div>
+          <div class="contact-info">
+            <h4>Follow Us</h4>
+            <a href="#" target="_blank" rel="noopener">Facebook: /ACTNorthCampus</a>
+            <a href="#" target="_blank" rel="noopener">Twitter/X: @ACTNorthCampus</a>
+            <a href="#" target="_blank" rel="noopener">LinkedIn: ACT North Campus</a>
+            <a href="#" target="_blank" rel="noopener">YouTube: ACT North Campus</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="contact-map-box">
+        <div class="map-placeholder">
+          <div class="map-pin">📌</div>
+          <h3>ACT North Campus</h3>
+          <p>North Campus Drive, Tipolo<br>Mandaue City, Cebu 6014</p>
+          <a class="map-link" href="https://maps.google.com/?q=Mandaue+City+Cebu+Philippines" target="_blank" rel="noopener">Open in Google Maps →</a>
+          <p class="map-hint">Replace this block with a Google Maps &lt;iframe&gt; embed</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════ CTA ═══════════ -->
+<section class="cta-band">
+  <div class="container cta-inner">
+    <h2>Begin Your Journey at ACT</h2>
+    <p>Applications are open for the upcoming academic year. Take the first step toward a future in technology.</p>
+    <div class="cta-btns">
+      <button class="btn-white" data-modal="apply">Apply Online</button>
+      <button class="btn-outline-white" data-modal="info">Request Information</button>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer>
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo">Asian College of Technology<span>North Campus</span></div>
+      <p>Committed to delivering quality education and producing world-class technology professionals since 1984.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Academics</h4>
+      <a href="#programs">Programs &amp; Courses</a>
+      <a href="#contact">Academic Calendar</a>
+      <a href="#programs">Graduate School</a>
+      <a href="#about">Faculty Directory</a>
+    </div>
+    <div class="footer-col">
+      <h4>Student Life</h4>
+      <a href="#about">Organizations</a>
+      <a href="#about">Sports &amp; Athletics</a>
+      <a href="#news">Scholarships</a>
+      <a href="#contact">Career Services</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <a href="#">📍 North Campus Drive, Cebu</a>
+      <a href="tel:032-888-0000">📞 (032) 888-0000</a>
+      <a href="mailto:northcampus@act.edu.ph">✉️ northcampus@act.edu.ph</a>
+      <a href="#" target="_blank">🌐 Facebook Page</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 <b>Asian College of Technology – North Campus</b>. All rights reserved.</span>
+    <span>Privacy Policy · Terms of Use</span>
+  </div>
+</footer>
+
+
+<!-- ══ BACK TO TOP ══ -->
+<button id="back-to-top" title="Back to top">↑</button>
+
+
+<!-- ═══════════ NEWS MODAL ═══════════ -->
+<div class="modal-overlay" id="news-modal">
+  <div class="modal-box">
+    <button class="modal-close" id="news-close">×</button>
+    <span id="modal-tag" class="news-tag"></span>
+    <h2 id="modal-title"></h2>
+    <p id="modal-date" class="modal-date"></p>
+    <p id="modal-body" class="modal-body-text"></p>
+  </div>
+</div>
+
+
+<!-- ═══════════ INQUIRY MODAL ═══════════ -->
+<div class="modal-overlay" id="inquiry-modal">
+  <div class="modal-box">
+    <button class="modal-close" id="inquiry-close">×</button>
+    <h2 id="inquiry-title">Apply for Admission</h2>
+    <p class="modal-date" style="margin-bottom:20px;">Our admissions team will contact you within 1–2 business days.</p>
+    <form id="inquiry-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label>First Name *</label>
+          <input type="text" placeholder="Juan" required/>
+        </div>
+        <div class="form-group">
+          <label>Last Name *</label>
+          <input type="text" placeholder="dela Cruz" required/>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Email Address *</label>
+        <input type="email" placeholder="juan@example.com" required/>
+      </div>
+      <div class="form-group">
+        <label>Phone Number</label>
+        <input type="tel" placeholder="+63 9XX XXX XXXX"/>
+      </div>
+      <div class="form-group">
+        <label>Applicant Type *</label>
+        <select required>
+          <option value="">Select type…</option>
+          <option>Incoming Freshman</option>
+          <option>Transferee</option>
+          <option>Graduate Student</option>
+          <option>International Student</option>
+        </select>
+      </div>
+      <div class="form-group" id="program-group">
+        <label>Program of Interest</label>
+        <select>
+          <option value="">Select a program…</option>
+          <option>BS Computer Science</option>
+          <option>BS Information Technology</option>
+          <option>BS Data Science</option>
+          <option>BS Electronics Engineering</option>
+          <option>BS Civil Engineering</option>
+          <option>BS Business Administration</option>
+          <option>MS Computer Science</option>
+          <option>Master of Business Administration</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Message / Questions</label>
+        <textarea placeholder="Any questions for the admissions team…"></textarea>
+      </div>
+      <button type="submit" class="form-submit">Submit Inquiry</button>
+    </form>
+    <div id="form-success" style="display:none;text-align:center;padding:28px 0;">
+      <div style="font-size:3rem;margin-bottom:12px;">✅</div>
+      <h3 style="font-family:'Noto Serif Display',serif;color:#0B1E3E;margin-bottom:8px;">Inquiry Received!</h3>
+      <p style="color:#6B7280;font-size:14px;">Thank you! Our admissions team will reach out within 1–2 business days.</p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
